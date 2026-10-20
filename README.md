@@ -1,5 +1,9 @@
 # PDX Format
 
+> Part of **[pdx-toolkit](https://github.com/mikejaklitsch/pdx-toolkit)**, developer tooling and AI-agent integration for *Europa Universalis V* modding.
+>
+> **In plain English:** a formatter and VS Code extension that refuses malformed input and pinpoints the bad brace instead of truncating the file.
+
 CLI formatter and VS Code extension for Paradox Interactive script files (`.txt`, `.gui`).
 
 Based on [F1r3Pr1nc3's paradox-formatter](https://github.com/F1r3Pr1nc3/paradox-formatter) (MIT License).
